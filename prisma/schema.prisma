@@ -1,0 +1,80 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id               String   @id @default(cuid())
+  address          String   @unique
+  nonce            String
+  energy           Int      @default(100)
+  maxEnergy        Int      @default(100)
+  lastEnergyUpdate DateTime @default(now())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  questProgress QuestProgress[]
+  inventory     InventoryItem[]
+  sessions      Session[]
+}
+
+model QuestProgress {
+  id          String    @id @default(cuid())
+  userId      String
+  questId     String
+  day         Int
+  progress    Int       @default(0)
+  target      Int       @default(1)
+  completed   Boolean   @default(false)
+  completedAt DateTime?
+  reward      String    @default("wood:1")
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questId, day])
+  @@index([userId, day])
+}
+
+model InventoryItem {
+  id        String   @id @default(cuid())
+  userId    String
+  itemType  String
+  quantity  Int      @default(1)
+  rarity    String   @default("common")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, itemType])
+  @@index([userId])
+}
+
+model LeaderboardEntry {
+  id           String   @id @default(cuid())
+  address      String   @unique
+  seasonPoints Int      @default(0)
+  questPoints  Int      @default(0)
+  totalPoints  Int      @default(0)
+  streak       Int      @default(0)
+  updatedAt    DateTime @updatedAt
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([expiresAt])
+}
