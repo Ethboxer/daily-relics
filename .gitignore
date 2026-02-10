@@ -41,3 +41,7 @@ prisma/dev.db-journal
 contracts/cache/
 contracts/out/
 contracts/broadcast/
+
+# one-time wallet files (never commit)
+scripts/out/
+*-wallet.txt

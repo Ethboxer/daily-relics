@@ -1,18 +1,18 @@
 {
   "accountAssociation": {
-    "header": "REPLACE_WITH_HEADER",
-    "payload": "REPLACE_WITH_PAYLOAD",
-    "signature": "REPLACE_WITH_SIGNATURE"
+    "header": "eyJmaWQiOjAsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHg5YjM3NGRmMDgwNjg4NGFlOGNhZGU4MjQyMmM1ZTI0NGNhMWNlZTRhIn0",
+    "payload": "eyJkb21haW4iOiJkYWlseS1yZWxpY3MudmVyY2VsLmFwcCJ9",
+    "signature": "YSYMc7pE2cd74cuaagkHu7JpngXlJIZOGucqMnn13fd1Up0vXCBo-xgkm4YrqM5CQ3_wafsWlqW93oS-emvhhxs"
   },
   "frame": {
     "version": "1",
     "name": "Daily Relics",
-    "iconUrl": "https://your-app.vercel.app/icon.png",
-    "homeUrl": "https://your-app.vercel.app",
-    "imageUrl": "https://your-app.vercel.app/og.png",
+    "iconUrl": "https://daily-relics.vercel.app/icon.png",
+    "homeUrl": "https://daily-relics.vercel.app",
+    "imageUrl": "https://daily-relics.vercel.app/og.png",
     "buttonTitle": "Play Daily Relics",
-    "splashImageUrl": "https://your-app.vercel.app/splash.png",
+    "splashImageUrl": "https://daily-relics.vercel.app/splash.png",
     "splashBackgroundColor": "#101113",
-    "webhookUrl": "https://your-app.vercel.app/api/webhook"
+    "webhookUrl": "https://daily-relics.vercel.app/api/webhook"
   }
 }

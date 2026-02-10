@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     title: "Daily Relics - Idle RPG",
     description: "Onchain idle RPG on Base",
   },
+  other: {
+    "base:app_id": "698b9cb578b9509772ee00ce",
+  },
 };
 
 export const viewport: Viewport = {
