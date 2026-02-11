@@ -13,6 +13,19 @@
     "buttonTitle": "Play Daily Relics",
     "splashImageUrl": "https://daily-relics.vercel.app/splash.png",
     "splashBackgroundColor": "#101113",
-    "webhookUrl": "https://daily-relics.vercel.app/api/webhook"
+    "webhookUrl": "https://daily-relics.vercel.app/api/webhook",
+    "primaryCategory": "games",
+    "tags": ["collectibles", "daily", "nft", "base", "web3"],
+    "subtitle": "Daily NFT Collector",
+    "description": "Collect unique daily relics and build your NFT collection on Base.",
+    "screenshotUrls": [
+      "https://daily-relics.vercel.app/screenshots/1.png",
+      "https://daily-relics.vercel.app/screenshots/2.png"
+    ],
+    "heroImageUrl": "https://daily-relics.vercel.app/hero.png",
+    "tagline": "Collect Daily Relics",
+    "ogTitle": "Daily Relics",
+    "ogDescription": "Collect unique daily relics on Base",
+    "ogImageUrl": "https://daily-relics.vercel.app/og.png"
   }
 }
